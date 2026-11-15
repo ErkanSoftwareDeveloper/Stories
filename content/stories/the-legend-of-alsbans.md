@@ -3,7 +3,7 @@ title: "The Legend of Alsbans"
 slug: "legend-of-alsbans"
 description: "In the green forests of Humpellia and the towering dark of Trixalisse, Alsbans grows from loss into legend. His story moves through ancient wizards, broken families, war against Meras, and the hard search for a place to belong."
 publishedAt: "2025-12-18"
-updatedAt: "2026-11-12"
+updatedAt: "2026-11-15"
 status: "published"
 coverImage: "/images/stories/alsbans-cover.png"
 coverAlt: "A cloaked figure lifting a newborn beneath a sky filled with stars."
@@ -11475,3 +11475,538 @@ He knew now that his revenge upon Meras would not come only from killing him.
 Alsbans closed his eyes.
 
 And tried to sleep.
+
+## Chapter 11: The Price of Gold
+
+Alsbans opened his eyes to the same silence that had filled the cave the night before.
+
+For a while, he lay still, thinking of what he had learned. He now knew the names of his mother, his father, and his grandfather. He knew where he had been born, and why he had grown up without a family.
+
+Yet even with some of the questions about his past answered, a formidable obstacle remained before him.
+
+The stones sealing the cave's entrance.
+
+He rose, brushed the dust from his clothes, and looked toward the small opening above. Just then, he heard the beating of wings.
+
+Nipem had returned.
+
+But this time, the little bird was not alone.
+
+“Alsbans!” Nipem called. “I found them, just as you asked!”
+
+Alsbans lifted his head.
+
+Two giants stood beyond the opening.
+
+One was far taller than the other. He wore black garments, and his enormous frame obscured much of the light. The second was shorter, though beside an ordinary man he would still have seemed immense.
+
+Both bent down to peer into the cave.
+
+“So you're the Chosen One!”
+
+Their voices echoed from the stone walls.
+
+Alsbans stepped forward to meet them. He showed neither fear nor the helplessness of a prisoner pleading for mercy. He straightened his shoulders and raised his head, determined to face them at his strongest.
+
+“You were the ones who shut me in here, weren't you?”
+
+“Yes,” one of the giants answered.
+
+Nipem tried to speak. “Alsbans, they—”
+
+Alsbans raised a hand.
+
+“Nipem.”
+
+The bird fell silent.
+
+“I want to speak to them alone. You may go.”
+
+Nipem looked troubled. “Are you certain?”
+
+“I am.”
+
+The bird glanced at the giants. He knew they had no intention of opening the cave, and he did not want to leave Alsbans alone with them. But Alsbans had made up his mind.
+
+Reluctantly, Nipem spread his wings and flew away.
+
+***
+
+The taller giant leaned toward the opening.
+
+“Yes, Alsbans. We closed the entrance. We saved you from Meras's soldiers.”
+
+Alsbans nodded.
+
+“Then I sincerely thank you both. The danger has passed, and Meras's soldiers are no longer here. If you would open the entrance, I would like to continue my journey.”
+
+The giants exchanged a look.
+
+“Do you think it will be that simple?” the taller one asked.
+
+Alsbans frowned. “What do you mean?”
+
+“You may be called the Chosen One. Perhaps the whole world knows your name.” The giant leaned closer. “But we will not let you out of this cave.”
+
+Alsbans watched him for a moment.
+
+“Why?”
+
+Neither answered.
+
+“Why lock me in here, only to refuse to release me? What do you gain from keeping me?”
+
+The taller giant folded his arms.
+
+“Because we were paid to put you here, Alsbans.”
+
+Alsbans's eyes narrowed. “Paid?”
+
+“Yes.”
+
+“What was the payment?”
+
+“We haven't been paid anything to open the entrance,” the giant replied with a smile.
+
+The other burst into laughter.
+
+“Besides, if we hand you over to Meras's soldiers, we could earn an even better reward!”
+
+The taller giant nodded. “Gold, jewels. They'll give us a great deal for you.”
+
+“And with all that gold, we could fill our bellies every day!”
+
+The shorter giant leaned closer.
+
+“Perhaps we'll eat you instead!”
+
+They roared with laughter.
+
+Alsbans listened without allowing his expression to change.
+
+After a moment, he asked, “What are your names?”
+
+The giants stopped laughing.
+
+“What?”
+
+“I asked your names.”
+
+The taller one gestured to himself. “I'm Menes.” He pointed to his companion. “And that's Fis.”
+
+The shorter giant nodded. “Yes. Fis.”
+
+Alsbans fixed his gaze on Menes.
+
+“Then tell me, Menes. You still haven't answered my question.”
+
+“Which question?”
+
+“What did you receive for sealing this cave and keeping Meras's army away from me?”
+
+A broad grin spread across Menes's face.
+
+“Oh, that.”
+
+Fis began to chuckle.
+
+“Deer, Alsbans,” Menes said.
+
+Alsbans went still. “What?”
+
+“Deer. And plenty of other animals.”
+
+Fis nodded eagerly.
+
+“They agreed to become our food in exchange for keeping you safe!”
+
+The two giants began laughing again.
+
+Anger surged through Alsbans.
+
+Creatures he had never met had surrendered their lives for him. Animals who had never seen his face or spoken a word to him had given themselves up so that he might survive.
+
+And the ones who had killed them now spoke of their sacrifice as a joke.
+
+Alsbans clenched his fists, but he did not let his anger show.
+
+He remembered what he had learned in Petracisa.
+
+*I must not let anger rule me.*
+
+He lifted his head and met Menes's eyes.
+
+“I can offer you something more valuable than anything Meras would give you.”
+
+The laughter subsided.
+
+Fis leaned forward. “And what would that be?”
+
+“Philosophy,” Alsbans replied calmly.
+
+For a heartbeat, there was silence.
+
+Then both giants burst into thunderous laughter.
+
+“I can offer you philosophy,” Alsbans continued. “Something that can shield your heart when you are sorrowful, teach you to appreciate happiness when you find it, and bring healing to your spirit, whatever life places before you.”
+
+Menes doubled over, clutching his stomach.
+
+“Philosophy?”
+
+Fis laughed so hard he nearly fell.
+
+“He wants to give us philosophy!”
+
+Their laughter shook the cave.
+
+Alsbans waited patiently before asking, “What is so funny about that?”
+
+“We thought you were clever, Alsbans,” Menes answered.
+
+Fis shook his head in mock disappointment. “So all those stories were lies!”
+
+“You are no Chosen One!” Menes declared. “The one who writes his own destiny, they say!”
+
+Fis grinned. “You? Write your own destiny?”
+
+Menes snorted.
+
+“Look at you. Trapped in a cave. You cannot even open your own door!”
+
+Alsbans said nothing. His silence only encouraged them.
+
+Menes turned to Fis.
+
+“Why don't you bring us a few more of those animals that gave their lives for him?”
+
+Fis grinned. “Especially the pink pigs!”
+
+“Ah, yes,” Menes said. “They tasted wonderful.”
+
+Fis laughed again.
+
+“Do you remember that one, Menes? It walked right into my mouth!”
+
+Alsbans held himself still.
+
+Menes leaned closer, his voice thick with amusement.
+
+“Do you know the worst part, Alsbans? All those animals that sacrificed themselves for you came to us as if they were doing something noble.”
+
+Fis burst out laughing.
+
+“And then they became our soup!”
+
+Alsbans felt his throat tighten.
+
+He wanted to shout at them. He wanted to make them answer for every word.
+
+But he had no weapon, two giants stood before him, and the cave was still his prison. If he surrendered to his fury, he would accomplish nothing.
+
+So he thought instead.
+
+After a moment, his fingers brushed against something familiar in his pocket.
+
+A small piece of gold.
+
+One name was engraved upon it.
+
+**Inos.**
+
+An idea came to him.
+
+He raised his head.
+
+“What if I offered you gold?”
+
+***
+
+Menes stopped laughing.
+
+“Gold?”
+
+“Yes.”
+
+Fis moved closer. “How much?”
+
+“One piece,” Alsbans replied.
+
+Menes's expression hardened.
+
+“One?”
+
+“Yes.”
+
+“Are you mocking us?” Menes roared.
+
+Fis shook his head. “He's wasting our time!”
+
+Menes seized a great stone and pushed it over the little opening.
+
+The light vanished.
+
+“Then you won't have any light, either!” he shouted through the rock.
+
+Fis laughed. “Come on, Menes. Let's call Meras's soldiers. This one has nothing to offer us!”
+
+They were about to leave when Alsbans called from the darkness.
+
+“I'll give you a piece of Inos's gold!”
+
+Silence.
+
+Menes stopped.
+
+Fis stared at him. “What did he say?”
+
+“Inos's… gold?” Menes repeated.
+
+The stone was dragged away at once, and light spilled into the cave again.
+
+Menes bent toward the opening.
+
+“What are you talking about, Alsbans?”
+
+“Exactly what you heard.”
+
+“Show us!”
+
+Alsbans reached into his pocket and held up the gold.
+
+The giants leaned in to read the inscription.
+
+**INOS.**
+
+Fis was speechless. Menes could not take his eyes off it.
+
+“Inos's gold…”
+
+This was no ordinary treasure. Gold belonging to Inos was extraordinarily valuable, almost impossible to find.
+
+Fis whirled toward Menes.
+
+“Hurry! Open the cave!”
+
+Menes continued staring at the gold.
+
+“With that piece, we could buy anything!” Fis exclaimed. “We could build the largest farm we want and keep as many animals as we please!”
+
+Menes laughed.
+
+“We'll have the pink pigs walking straight into our mouths!”
+
+They laughed together, forgetting all about the philosophy Alsbans had offered. There was only one thing in their minds now.
+
+Gold.
+
+***
+
+Fis hurried to the sealed entrance and began pushing at the massive stones.
+
+They were heavier than he expected. No matter how hard he strained, he could not move them alone.
+
+“Menes! Help me!”
+
+Menes joined him, and together they heaved against the rocks. Earth trembled; stone ground against stone. After a long struggle, the boulders shifted and the passage opened.
+
+For the first time in days, Alsbans saw the light of the outside world before him.
+
+He drew a deep breath.
+
+Menes bent down and held out his hand.
+
+“Now give us the gold.”
+
+Alsbans did not retreat.
+
+“No. Nipem must come first.”
+
+Fis stared. “What?”
+
+“I want a witness.”
+
+The giants exchanged glances.
+
+Alsbans continued, “How do I know you won't break your word as soon as you have the gold?”
+
+Menes laughed, and Fis smiled broadly.
+
+“Us?” Fis said, thumping his chest. “We're among the most trustworthy there are!”
+
+Menes nodded. “Fine, Alsbans. Call your witness.”
+
+Alsbans looked down. A small worm was crawling across the ground.
+
+He bent toward it.
+
+“Find Nipem. Tell him to come here.”
+
+The worm disappeared.
+
+The giants sat outside the entrance to wait.
+
+Fis soon grew impatient.
+
+“How much longer?”
+
+Alsbans did not answer.
+
+Before long, the sound of wings reached them.
+
+Nipem had returned.
+
+“Alsbans!” the little bird called as he flew into the cave. “You sent for me, sir?”
+
+Alsbans drew him aside, away from the giants, and spoke quietly.
+
+“Nipem, I need you to do something.”
+
+“What is it, Alsbans?”
+
+“Bring me a sword.”
+
+Nipem stared at him.
+
+“A sword?”
+
+“Yes.”
+
+“What kind of sword?”
+
+“I told you to bring me a sword, Nipem.” Alsbans lowered his voice. “When I say *now*, put it in my hand.”
+
+Nipem did not understand the plan, but he recognized the determination in Alsbans's eyes.
+
+“Very well, Alsbans.”
+
+He spread his wings and flew away.
+
+The giants leapt to their feet.
+
+“Where is he going?” Menes demanded.
+
+“Wasn't he supposed to be your witness?” Fis added.
+
+Alsbans answered calmly.
+
+“He told me how trustworthy you are. I believe you now, so I sent him away.”
+
+Fis beamed.
+
+“You see, Menes?”
+
+Menes nodded.
+
+“I told you!” Fis said. “We're the most trustworthy of all!”
+
+The two giants grinned at each other.
+
+Menes extended his hand.
+
+“Then give me the gold.”
+
+***
+
+Alsbans took the gold from his pocket.
+
+For the last time, he looked at the name engraved there.
+
+*Inos.*
+
+He thought of his brother, of Petracisa, and of the friendship Inos had shown him when he gave him this gift.
+
+Then he raised his head and placed the gold in Menes's palm.
+
+Menes closed his enormous fingers around it. His eyes shone as he examined his prize.
+
+Suddenly, he turned to Fis and shouted,
+
+“CATCH HIM!”
+
+Fis lunged for Alsbans.
+
+But Alsbans was ready.
+
+He sprang backward, slipped beyond the giant's grasp, and ran toward the forest.
+
+“HE'S ESCAPING!” Fis roared.
+
+Menes clutched the gold tightly.
+
+“You can't escape us, Alsbans! We'll sell you to Meras and get even more gold!”
+
+Alsbans kept running.
+
+He knew how enormous the giants were, and that an unarmed man could not stand against them. But he also knew exactly what he needed to do.
+
+He leapt onto a stone.
+
+“NOW!” he shouted.
+
+Wings beat overhead.
+
+Nipem had returned.
+
+The little bird dropped the sword into Alsbans's outstretched hand.
+
+Alsbans caught it.
+
+Before Menes understood what was happening, Alsbans sprang from the stone. The blade flashed through the air, severing both of the giant's arms.
+
+Menes screamed and collapsed to the ground.
+
+The gold rolled out of his grasp and fell onto the earth.
+
+Fis stared at his companion, then charged at Alsbans in fury.
+
+Alsbans slipped aside, evaded the attack, and swung again.
+
+Fis lost both arms as well.
+
+The shorter giant cried out and crashed to the ground.
+
+Moments earlier, the two had mocked Alsbans and laughed at the animals who had died to protect him. Now they lay helpless upon the earth. They could no longer seize their prey or lift animals to their mouths; they would have to survive by crawling and eating the grass within reach.
+
+Alsbans approached them slowly.
+
+Menes writhed in pain. Fis struggled to rise but could not.
+
+Alsbans bent down, picked up the gold, and looked at its inscription.
+
+**Inos.**
+
+He returned it to his pocket.
+
+Then he turned to the giants.
+
+“Listen to me.”
+
+Menes lifted his head.
+
+“You will never again kill animals with such cruelty.”
+
+Fis groaned upon the ground.
+
+“Creatures came to help me, and you took their lives. You laughed at their sacrifice, though you had never even known them.”
+
+He paused.
+
+“To you, they were nothing but food.”
+
+Neither giant answered.
+
+Alsbans lowered his sword.
+
+“From now on, you will live on what you can reach upon the ground.”
+
+He looked at Menes and Fis one last time before turning away.
+
+The sword was in his hand. Inos's gold was safely in his pocket. And a long road still lay ahead.
+
+Alsbans walked toward the forest.
+
+Behind him, the two giants who had mocked him lay crawling through the grass, their cries of pain following him for a while before fading into the distance.
+
+**Alsbans continued his journey.**
+
