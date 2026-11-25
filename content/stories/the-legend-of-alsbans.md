@@ -3,7 +3,7 @@ title: "The Legend of Alsbans"
 slug: "legend-of-alsbans"
 description: "In the green forests of Humpellia and the towering dark of Trixalisse, Alsbans grows from loss into legend. His story moves through ancient wizards, broken families, war against Meras, and the hard search for a place to belong."
 publishedAt: "2025-12-18"
-updatedAt: "2026-11-15"
+updatedAt: "2026-12-25"
 status: "published"
 coverImage: "/images/stories/alsbans-cover.png"
 coverAlt: "A cloaked figure lifting a newborn beneath a sky filled with stars."
@@ -12010,3 +12010,300 @@ Behind him, the two giants who had mocked him lay crawling through the grass, th
 
 **Alsbans continued his journey.**
 
+Nipem flew swiftly to Alsbans's side. Noticing the little bird's distress, Alsbans slowed his pace.
+
+"What is it, Nipem?"
+
+Nipem did not answer immediately. Instead, he looked back at the giants they had left behind.
+
+"Alsbans, why did you punish them like that? You were already free of the cave. You could have escaped without hurting them."
+
+Alsbans stopped. Turning towards the little bird, he asked calmly, "Nipem, where do you think they are going now?"
+
+Nipem looked towards the giants. Menes and Fis were dragging themselves across the ground in agony, shouting at the top of their voices.
+
+"Meras's soldiers! Meras's soldiers!"
+
+Nipem watched them for a moment.
+
+"To Meras, I suppose."
+
+"That is precisely why," Alsbans said. "I did not merely punish them, Nipem. I helped them as well."
+
+"How did you help them?"
+
+"They will tell Meras's soldiers that they found me. Had they still possessed their former strength, Meras would have made slaves of them. One day, they would have stood against us as two of our greatest enemies."
+
+Alsbans watched the giants disappear into the distance.
+
+"But now Meras's soldiers will consider them useless. They will not take them along, nor will they even bother to lay a hand on them."
+
+Nipem asked in astonishment, "But you cannot know that for certain, Alsbans!"
+
+Alsbans resumed his walk. There was neither hesitation in his expression nor regret for what he had said.
+
+"I am the one who writes fate, Nipem."
+
+He paused and glanced back.
+
+**"So I wrote it. So it was inscribed."**
+
+Nipem said nothing more. Spreading his wings, he flew ahead of Alsbans and continued to guide him.
+
+***
+
+For a while, they travelled through the forest, Nipem flying ahead while Alsbans followed with his sword in hand.
+
+"I have noticed something, Alsbans," Nipem said.
+
+"What is it?"
+
+"Whenever you come close to Legacy, you are forced to turn away from your path. Something always happens."
+
+Alsbans slowed his steps. It was a thought he had entertained before, and now he was hearing it from Nipem.
+
+"You are right," he said. "No matter how far I travel, it feels as though something in these forests is keeping me here."
+
+"What could it be?"
+
+Alsbans thought for a moment. He recalled everything that had happened since the beginning of his journey. Each time he had come close to reaching Legacy, another obstacle had appeared before him.
+
+Then a thought occurred to him.
+
+"Perhaps it is my dream, Nipem."
+
+"Your dream?"
+
+"The woman I see in my dreams... Perhaps it is because I have not found her yet."
+
+Curious, Nipem drew closer. He was about to ask who the woman was when Alsbans spoke again.
+
+"Tell me about Meras, Nipem."
+
+The little bird was surprised.
+
+"Meras?"
+
+"Yes. I want to know everything you know about him."
+
+Nipem indicated a tree farther ahead.
+
+"Then let us rest beneath that tree for a while."
+
+Alsbans sat beneath it, laid his sword beside him, and prepared to listen.
+
+***
+
+"Very little is known about Meras, Alsbans," Nipem began. "But it is known that he possesses tremendous strength. Though shorter than the giants, he is the tallest in all of Humpellia."
+
+Alsbans listened in silence.
+
+"Nothing pleases him more than inflicting suffering upon others. He is bound by his fate to tear Legacy apart."
+
+Nipem paused before continuing.
+
+"His eyes are said to remain closed at all times. Some believe he has no eyes at all, as though he once possessed them and somehow lost them..."
+
+Alsbans frowned.
+
+"And what does he look like?"
+
+"The finest jewels belong to him. Every garment he wears is adorned with precious stones. He wears a crimson cloak."
+
+Nipem's voice grew solemn.
+
+"It is said that his cloak owes its colour to the blood of Legacy."
+
+Alsbans did not take his eyes off the little bird.
+
+"And his sword bears the skull of Lega, the founder of Legacy."
+
+Neither spoke for a moment. Alsbans tried to picture the enemy whose shadow had fallen across so many years of his life.
+
+Nipem continued.
+
+"Meras's soldiers are descended from him, Alsbans. They are his grandchildren, and they fight in his name."
+
+"What of those who are not of his bloodline?"
+
+"They are called the Merans. Meras's soldiers hold them in great esteem. The Merans are regarded as their brothers, though they do not share the same fathers."
+
+Alsbans nodded.
+
+After a brief silence, Nipem began to reveal another truth that Alsbans had yet to learn.
+
+"But none of these things is what sets Meras apart from others."
+
+Alsbans turned towards him.
+
+"What does, then?"
+
+"Meras is one of those who existed when nothing else existed."
+
+The expression on Alsbans's face changed.
+
+"He is the being who maintains the balance between good and evil."
+
+"What do you mean, maintains the balance?"
+
+Nipem lowered his head slightly.
+
+"Evil was created so that we might recognise the existence of good, Alsbans. It was then that Meras was created."
+
+Alsbans sprang to his feet.
+
+"How could such a thing be possible?"
+
+Nipem fell silent.
+
+The astonishment on Alsbans's face gave way to anger.
+
+"Are the gods the source of all the evil that has befallen these lands?"
+
+"Yes, but—"
+
+Alsbans interrupted him.
+
+"Did people have to suffer in order to understand goodness? Did children have to grow up without their mothers and fathers?"
+
+He thought of his own mother. He remembered his father, his grandfather, Cesa, Kesal, and all the people he had lost along the way.
+
+He could not accept that all this suffering was the consequence of an evil created merely to reveal the existence of good.
+
+"Then let everyone know!" he cried.
+
+"One day, I shall leave this forest, Nipem. I shall avenge all those who have suffered."
+
+He clenched his fists.
+
+**"And I shall destroy the one who was created to be evil."**
+
+Nipem saw the resolve in Alsbans's eyes. He wanted to speak, but remained silent.
+
+After a while, Alsbans regained control of his anger and turned towards the little bird.
+
+"Tell me, Nipem. Is there anything else you know about Meras that most others do not?"
+
+Nipem waited a moment before answering.
+
+"There is, Alsbans."
+
+Alsbans listened attentively.
+
+"Meras's fate is evil."
+
+Nipem looked at him.
+
+**"And you alone can change his fate."**
+
+Alsbans fell silent.
+
+*To change Meras's fate...*
+
+For years, he had tried to understand his own destiny. Now he was faced with the truth that he could change the destiny of another.
+
+He did not yet know what that meant.
+
+He picked up his sword and set off once more. Nipem immediately flew after him.
+
+"Where are we going now, Alsbans?"
+
+Alsbans looked into the depths of the forest.
+
+"First, we shall fulfil our first task, Nipem."
+
+"And what is that?"
+
+"We shall find the woman from my dreams."
+
+***
+
+While Alsbans and Nipem journeyed deeper into the forest, Menes and Fis had finally reached Meras's soldiers.
+
+The soldiers recoiled in fear at the sight of the giants. They could hardly comprehend what had become of these two immense creatures, both stripped of their arms.
+
+Menes shouted with all his strength.
+
+"WE FOUND ALSBANS!"
+
+Fis echoed his words.
+
+"We found Alsbans! We know where he is!"
+
+One figure stepped forward from among the soldiers.
+
+Xelax.
+
+As Meras's right hand, Xelax had received an order from Meras himself to kill Alsbans. He had no intention of returning before his task was complete.
+
+He approached the giants slowly. After examining their wounds, he looked them in the eyes.
+
+"Where is he?"
+
+Menes answered eagerly.
+
+"He is not far from the road to Legacy. He should be somewhere near Peranit."
+
+Xelax raised his head and turned towards his soldiers.
+
+"Prepare yourselves!"
+
+He pushed the giants aside.
+
+"We are leaving!"
+
+Meras's soldiers began to gather at once. Menes and Fis remained on the ground, thinking of the reward they expected to receive.
+
+They believed they would finally have everything they wanted.
+
+Gold...
+
+Jewels...
+
+The great farm they had dreamed of...
+
+But the soldiers began to march past them.
+
+Fis called out anxiously.
+
+"What about our gold?"
+
+One of the soldiers burst into laughter. He then approached Xelax and asked, "My lord, shall we take these giants with us as well?"
+
+Xelax turned and looked at Menes and Fis.
+
+"No."
+
+The soldier waited without saying a word.
+
+Xelax continued contemptuously.
+
+"They would be of no use to us. Look at them. They cannot even help themselves."
+
+He went on his way.
+
+For a while, Menes and Fis watched the soldiers depart. There was much they wanted to say, but their anger could no longer change anything.
+
+They had received neither gold nor a place among Meras's soldiers.
+
+The two giants who had once ridiculed Alsbans and refused to believe that he could write his own fate were now living the fate he had foreseen.
+
+Just as Alsbans had told Nipem, Meras's soldiers had not even bothered to lay a hand on them.
+
+*So I wrote it. So it was inscribed.*
+
+***
+
+Unaware of all that had happened, Alsbans continued his journey with Nipem.
+
+There was now someone he wished to find before reaching Legacy.
+
+The woman with the green eyes.
+
+He wanted to learn who she was, why she appeared in his dreams time and time again, and why he had never been able to see her face.
+
+But while Alsbans searched for the woman of his dreams, someone else was searching for him.
+
+Xelax and Meras's soldiers were close behind.
+
+And Xelax would not stand before Meras again until he had killed Alsbans.
