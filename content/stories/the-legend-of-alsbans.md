@@ -3,7 +3,7 @@ title: "The Legend of Alsbans"
 slug: "legend-of-alsbans"
 description: "In the green forests of Humpellia and the towering dark of Trixalisse, Alsbans grows from loss into legend. His story moves through ancient wizards, broken families, war against Meras, and the hard search for a place to belong."
 publishedAt: "2025-12-18"
-updatedAt: "2026-12-25"
+updatedAt: "2026-11-29"
 status: "published"
 coverImage: "/images/stories/alsbans-cover.png"
 coverAlt: "A cloaked figure lifting a newborn beneath a sky filled with stars."
@@ -12307,3 +12307,223 @@ But while Alsbans searched for the woman of his dreams, someone else was searchi
 Xelax and Meras's soldiers were close behind.
 
 And Xelax would not stand before Meras again until he had killed Alsbans.
+
+## Chapter 12:The Red Sands
+
+Alsbans and Nipem stopped to rest beside a spring. As Alsbans drank, Nipem settled on a nearby branch and spoke of something that had been on his mind for some time.
+
+“Do you know something, Alsbans? You have passed very close to Legacy. You have come near it time and again, yet somehow, every time, something has drawn you away.”
+
+Alsbans looked at his reflection in the water.
+
+“I sensed how close it was, Nipem. So very close… I also felt that I was about to discover the identity of the green-eyed woman from my dreams. But it never happened.”
+
+He drank another handful of water and straightened up.
+
+“Sometimes the things I wished for never came to pass. No matter how hard I tried, there were times when I could not write fate. Perhaps this time we will find her.”
+
+Nipem glanced into the depths of the forest.
+
+“Meras’s soldiers are behind us, Alsbans.”
+
+“Yes, they are. But they will not be able to follow the paths we have taken.”
+
+Bewildered, Nipem looked around.
+
+“What do you mean? There is nothing around us!”
+
+Alsbans smiled.
+
+“Even the trees speak to me, Nipem. You simply cannot hear them. Everything beneath the earth and everything in the heavens grants me passage. That is why we have come this far. Had I been forced to contend with each of them, I would have died long ago.”
+
+“Then why do they leave you alone, Alsbans?”
+
+“The enemy of my enemy is my friend, as they say, Nipem.”
+
+The little bird pondered his words for a while, unable to grasp their full meaning.
+
+“But why do they grant you passage? Is it because you are the chosen one?”
+
+Alsbans shook his head.
+
+“I am not afraid, Nipem. As long as I do not fear, nothing can stand in my way.”
+
+Nipem settled on his shoulder.
+
+“But are you truly afraid of nothing, Alsbans?”
+
+Alsbans looked at the little bird and smiled, but he did not answer the question.
+
+“Come, let us get some sleep, Nipem. We still have a long way to go.”
+
+---
+
+When they resumed their journey, they reached the edge of the forest.
+
+The trees grew fewer and farther apart. The greenery faded from the earth, giving way at last to crimson sands. Before them stretched a vast desert whose farthest reaches lay beyond their sight.
+
+Alsbans cast one last glance at the forest behind him.
+
+Among the trees, he had always known something of what was happening around him. He could hear the voices of the trees, the animals, and the creatures beneath the earth. With every step, he had known that he was not alone.
+
+But those voices were absent here.
+
+There was nothing to hear but the murmuring wind as it swept across the sands. He could no longer learn where Meras’s soldiers were, nor discover what dangers might await them ahead.
+
+He had lost the advantage the forest had afforded him.
+
+Here, there was only Nipem and himself.
+
+At midnight, Alsbans lit a fire. Both needed rest after their long journey. As the little bird lingered near the warmth, Alsbans spent some time gazing at the stars overhead.
+
+“Nipem?”
+
+“Yes, Alsbans?”
+
+“What would you wish for most in life?”
+
+Nipem answered without hesitation.
+
+“I would wish to be a Humpellian, Alsbans.”
+
+Alsbans turned to him in surprise.
+
+“A Humpellian?”
+
+“Yes. I would like to fight beside you.”
+
+Alsbans smiled. The little bird’s words pleased him. He looked at Nipem for a little while longer before lying down beside the fire and closing his eyes.
+
+---
+
+When they awoke the following morning, the desert had become unrecognisable.
+
+The sands had shifted during the night, erasing every trace of the path they had followed. Alsbans rose and surveyed his surroundings. He could no longer tell which direction they had come from or which way they ought to go.
+
+Nipem took flight to examine the surrounding desert.
+
+“Wait here, Alsbans. I will find the way.”
+
+“Very well, Nipem.”
+
+As the little bird flew away, Alsbans remained where he was. He waited for Nipem to return, but after a while something in the distance caught his attention.
+
+A small structure rose from the crimson sands.
+
+The sand-coloured building resembled a small fortress, with what appeared to be a handful of houses within its walls. Alsbans studied it carefully. Perhaps people lived there. Perhaps he could find something to eat and learn the way to Legacy.
+
+Taking his sword with him, he set off towards the fortress.
+
+When he reached the entrance, he reached out to open the great gate, only to discover that it was already open.
+
+Alsbans drew his sword and stepped cautiously inside.
+
+“Is anyone there?”
+
+No answer came.
+
+He ventured a little farther.
+
+“Does anyone live here?”
+
+As he looked around, he realised that the place did not resemble a settlement abandoned long ago. It seemed as though its inhabitants had left only recently.
+
+Everything was still in its place.
+
+Only the people were missing.
+
+Suddenly, a sound came from somewhere above him.
+
+Alsbans hurried towards it and raised his sword.
+
+“Come out!” he shouted.
+
+He waited.
+
+“I know you are there!”
+
+After a brief silence, a chicken emerged.
+
+Alsbans breathed a sigh of relief and lowered his sword. For a moment, he had believed that danger lay in wait for him.
+
+Yet the instant he turned around, he froze.
+
+A little girl stood before him.
+
+She appeared to be about seven years old, with white hair and bright blue eyes. She was struggling to hold a spear, its point directed towards Alsbans.
+
+“STAY BACK!”
+
+Alsbans did not move.
+
+The girl's hands were trembling. She was frightened, but she had no intention of lowering her spear.
+
+“Where is my sister?” she shouted.
+
+Alsbans looked at her in confusion.
+
+“Your sister?”
+
+“WHERE IS MY SISTER?”
+
+Alsbans slowly laid his sword on the ground and raised his hands.
+
+“Calm down. I have done nothing.”
+
+The little girl kept her spear pointed at him.
+
+“Why have you come here?”
+
+“I lost my way. I only wanted to ask if you had anything to eat.”
+
+“We have no food!”
+
+Her voice began to tremble.
+
+“There is no one here! Go away!”
+
+Alsbans kept his eyes on her as tears began to well in hers.
+
+“You took my sister away from me!”
+
+At that moment, Alsbans realised whom the little girl had mistaken him for.
+
+“I am not one of Meras’s soldiers. Calm down. I will not hurt you.”
+
+The girl said nothing.
+
+Still holding his hands in the air, Alsbans continued.
+
+“My name is Alsbans.”
+
+The expression on the little girl's face changed at once. Her eyes widened, and her grip on the spear loosened.
+
+“Alsbans?”
+
+“Yes.”
+
+“So you are Alsbans?”
+
+The spear fell from her hands.
+
+Alsbans still had his hands raised.
+
+“Yes, I am.”
+
+The little girl stared at him for a while. Then, unable to hold back her feelings any longer, she sank to her knees and began to cry.
+
+Alsbans slowly lowered his hands. Leaving his sword on the ground, he approached the little girl and knelt beside her.
+
+Watching her weep, he thought of his own childhood. He, too, had once been a child who did not know where his loved ones were, a child who waited for them to return.
+
+He knew better than most what it meant to have no one.
+
+He placed a hand on the little girl's shoulder.
+
+“Do not cry. I am here now.”
+
+The little girl raised her head and looked at him with tear-filled blue eyes.
+
+Alsbans spoke in a calm, resolute voice.
+
+**“We will save your sister, all right? I promise you.”**
