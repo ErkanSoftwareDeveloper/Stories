@@ -3,7 +3,7 @@ title: "The Legend of Alsbans"
 slug: "legend-of-alsbans"
 description: "In the green forests of Humpellia and the towering dark of Trixalisse, Alsbans grows from loss into legend. His story moves through ancient wizards, broken families, war against Meras, and the hard search for a place to belong."
 publishedAt: "2025-12-18"
-updatedAt: "2026-11-29"
+updatedAt: "2026-12-07"
 status: "published"
 coverImage: "/images/stories/alsbans-cover.png"
 coverAlt: "A cloaked figure lifting a newborn beneath a sky filled with stars."
@@ -12308,7 +12308,7 @@ Xelax and Meras's soldiers were close behind.
 
 And Xelax would not stand before Meras again until he had killed Alsbans.
 
-## Chapter 12:The Red Sands
+## Chapter 12: The Red Sands
 
 Alsbans and Nipem stopped to rest beside a spring. As Alsbans drank, Nipem settled on a nearby branch and spoke of something that had been on his mind for some time.
 
@@ -12527,3 +12527,240 @@ The little girl raised her head and looked at him with tear-filled blue eyes.
 Alsbans spoke in a calm, resolute voice.
 
 **“We will save your sister, all right? I promise you.”**
+
+The little girl suddenly pushed Alsbans away.
+
+“Then go and save her!”
+
+She turned and ran into the house. Alsbans stood where he was for a moment. He did not respond to the little girl's anger. He understood her pain; he knew what it meant to place all one's hope in a single promise made by another person.
+
+He stepped outside and looked around.
+
+“Nipem!”
+
+There was no answer.
+
+“NIPEM!”
+
+Nothing stirred across the red sands except the wind. The little bird had still not returned.
+
+Suddenly, he heard the sound of something falling inside the house.
+
+Alsbans spun around and rushed inside.
+
+“What happened? Where are you?”
+
+Following the little girl's cries, he opened the door. She lay on the floor, clutching her foot in pain. She had injured it in the fall and could no longer walk.
+
+Alsbans immediately knelt beside her. He carefully lifted her into his arms and carried her to the bed.
+
+“My sister!” the little girl cried. “I want my sister!”
+
+After laying her on the bed, Alsbans sat beside her.
+
+“Listen to me carefully. If you keep shouting, you'll help them find us. You must stay quiet.”
+
+The little girl continued to cry.
+
+“If you want to do something good for your sister, you need to calm down now.”
+
+The little girl fell silent. Tears still ran down her cheeks, but she was no longer shouting.
+
+Alsbans waited a moment before asking:
+
+“What is your name?”
+
+“Pelenia.”
+
+“All right, Pelenia. Now listen carefully. We need to find something to eat and some water. Otherwise, we'll both die here.”
+
+Pelenia turned her eyes towards Alsbans.
+
+“They were looking for you.”
+
+Alsbans hesitated.
+
+“For me?”
+
+“Yes, Alsbans. They were looking for you.”
+
+Alsbans could not answer. Only moments ago, he had promised the little girl that he would rescue her sister. Now he was learning that those who had taken her sister had been searching for him all along.
+
+Pelenia said nothing more. She was not angry with Alsbans. In her heart, she merely hoped that he would help her.
+
+If the chosen one spoken of in the legends was truly the man before her, then he was the one who would save them all.
+
+***
+
+Alsbans slowly stepped out of the house. Unable to contain the anger building within him any longer, he tore loose the first wooden board he came across and hurled it to the ground with all his strength.
+
+Just as he turned around, he saw Pelenia.
+
+The little girl had opened the door and was watching him, struggling to stand on her injured foot.
+
+Alsbans felt ashamed. He realised that his own anger might only frighten a little girl who was already living in fear.
+
+“I'll find you something to eat, Pelenia.”
+
+The girl shook her head.
+
+“I don't want any food.”
+
+Then she closed the door.
+
+Alsbans walked away from the house and sat upon a large stone outside. He lowered his head. Tears began to roll down his cheeks, yet he tried to appear as though he were not crying.
+
+No matter how hard he tried to remain strong, every new encounter brought another fragment of his past before him. The people he wished to save suffered, the places he longed to reach slipped further away, and the promises he had made grew ever heavier upon his shoulders.
+
+Just then, he heard a familiar voice.
+
+“What is wrong, Alsbans?”
+
+He raised his head.
+
+The turtle stood before him once more.
+
+This time, Alsbans did not grow angry. He neither blamed the gods nor asked the turtle to leave. On the contrary, he wanted to speak with him.
+
+He did not need someone to tell him that he was strong. He needed to speak with someone who knew how hard he tried to remain strong, someone who truly knew him.
+
+And the one before him was one of the gods.
+
+“How could I be all right?” Alsbans replied.
+
+The turtle listened in silence.
+
+“My fate has brought me sorrow. And the harder I try to change it, the more sorrow it brings me.”
+
+Alsbans looked down at his hands.
+
+“How much harder must I try? How many more people must I lose?”
+
+The turtle answered slowly.
+
+“Sometimes, great sacrifices are necessary for beautiful things to come to pass, Alsbans. For one who is destined to change not only himself, but everything, such sacrifices may be inevitable.”
+
+Alsbans raised his head.
+
+“But I never wanted to be the one!”
+
+His voice trembled.
+
+“Are you not gods? Could you not see that I never wanted to be the chosen one?”
+
+The turtle looked into his eyes.
+
+“Alsbans, you wrote your own fate. But we were not the ones who erased your former fate.”
+
+Alsbans fell silent.
+
+“The universe erased it. We never wished to erase it.”
+
+Neither spoke for a while. The turtle looked towards the house where Pelenia was staying.
+
+“That little girl, Alsbans…”
+
+Alsbans turned his head.
+
+“You are her only hope.”
+
+The turtle paused before continuing.
+
+“You are Kesal's only hope as well.”
+
+Alsbans's eyes widened.
+
+“Kesal…”
+
+It had been a long time since he had heard someone else speak that name.
+
+“He was someone I loved dearly.”
+
+He remembered the faith Kesal had placed in him, the day he had entrusted the people of Fenis to his care, and his final words. At a time when Alsbans himself had doubted his ability to lead, Kesal had believed in him.
+
+The turtle continued:
+
+“For Talis, Alsbans. For Melania. For your grandfather, Uzak…”
+
+Alsbans closed his eyes.
+
+“Do this.”
+
+He listened to the wind sweeping across the red sands. He thought of the names he had been given throughout his life, the vows he had sworn, and the promises he wished to keep.
+
+Then he slowly rose to his feet.
+
+“I will.”
+
+The turtle raised his head.
+
+“What will you do first?”
+
+The expression on Alsbans's face had changed.
+
+“I will rescue Pelenia's sister. Then I will go to Legacy. I will gather everyone I can there, and I will kill Meras.”
+
+The turtle turned away.
+
+“Do not be hasty, Alsbans.”
+
+As the turtle began to leave, Alsbans spoke again.
+
+“It's her, isn't it?”
+
+The turtle stopped.
+
+This time, Alsbans did not shout. He demanded no explanation and asked no further question. He simply waited to hear the answer.
+
+The turtle looked back one last time.
+
+**“It is her.”**
+
+***
+
+Alsbans suddenly began running towards the house where Pelenia was waiting.
+
+A feeling of excitement he had not known for a long time stirred within him. The man who, only minutes before, had been crushed beneath the weight of his fate was now running towards that very fate with all his strength.
+
+Then the voices of the gods rose:
+
+**“RED SANDS, AWAKEN!”**
+
+**“THE CHOSEN ONE HAS COME!”**
+
+Alsbans kept running.
+
+With every step, he felt that he was not alone. It was as though not only the living, but the dead were with him now.
+
+The mother and father he had never known, the people he had lost, those who had sacrificed their lives for him…
+
+He could not see them. He could not distinguish their voices from one another. Yet he could feel their presence.
+
+As he ran across the red sands, his past was no longer merely a burden he carried upon his shoulders. It was also a reason to take the steps that lay ahead.
+
+At last, he reached the house where Pelenia was staying. He hurriedly opened the door and stepped inside.
+
+“Pelenia!”
+
+The little girl raised her head in surprise.
+
+“What is it? What happened?”
+
+Alsbans smiled.
+
+“Get up. We're leaving!”
+
+For a moment, Pelenia did not know what to say. Then a glimmer of hope appeared in her eyes.
+
+“Are we going to rescue my sister?”
+
+“Yes.”
+
+The little girl asked eagerly:
+
+“Where do we start?”
+
+Alsbans looked out at the red sands.
+
+**“We start by finding Nipem.”**
+
