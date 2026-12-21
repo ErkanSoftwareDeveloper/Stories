@@ -70,7 +70,9 @@ function removeDocumentTitle(tokens, title) {
 
 function addChapterIds(tokens) {
   const chapters = [];
-  const occurrences = new Map();
+  // Reserve the anchors used by the reader template as well as previous chapters.
+  const usedIds = new Set(["main", "contents-title", "story-title", "chapters"]);
+  const nextSuffix = new Map();
 
   for (let index = 0; index < tokens.length; index += 1) {
     const token = tokens[index];
@@ -86,9 +88,11 @@ function addChapterIds(tokens) {
 
     const title = inlineText(tokens[index + 1]);
     const baseId = slugify(title);
-    const count = (occurrences.get(baseId) ?? 0) + 1;
-    occurrences.set(baseId, count);
-    const id = count === 1 ? baseId : `${baseId}-${count}`;
+    let id = baseId;
+    let suffix = nextSuffix.get(baseId) ?? 2;
+    while (usedIds.has(id)) id = `${baseId}-${suffix++}`;
+    nextSuffix.set(baseId, suffix);
+    usedIds.add(id);
 
     token.attrSet("id", id);
     chapters.push({ id, title });
