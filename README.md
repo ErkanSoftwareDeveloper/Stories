@@ -1,8 +1,19 @@
 # StoryWhiteBlue
 
-StoryWhiteBlue is a small independent literature website for comfortable long-form reading. It uses Markdown for story content and generates ordinary static HTML, CSS, and JavaScript that can be published directly on GitHub Pages.
+[Read the stories](https://erkansoftwaredeveloper.github.io/Stories/)
 
-The site has no backend, database, authentication, API routes, private environment variables, server rendering, or runtime Node.js requirement.
+I built StoryWhiteBlue to publish my writing. I write each story in Markdown, then a Node.js script turns it into static pages for GitHub Pages. Readers can save their place in the browser without creating an account.
+
+## Run locally
+
+With Node.js 20 or newer, run
+
+```sh
+npm ci
+npm run dev
+```
+
+Open the URL printed in the terminal. Restart the command after editing a story to rebuild the preview.
 
 ## Technologies
 
@@ -59,36 +70,12 @@ Compatibility redirects preserve the previous `reader.html` links and the earlie
 
 Story text is stored in `content/stories/`. Story and social images are stored in `public/images/`. The generated website is written to `out/` and is intentionally ignored by Git.
 
-## Install
-
-```sh
-npm install
-```
-
-For reproducible CI-style installation, use `npm ci` after the lock file exists.
-
-## Local development
-
-Build the site and start its local preview server:
-
-```sh
-npm run dev
-```
-
-Open the address printed in the terminal. Restart the command after editing content so the preview is rebuilt.
-
-To build and preview separately:
-
-```sh
-npm run build
-npm run preview
-```
-
 ## Production build
 
 ```sh
 npm run build
 npm run check
+npm run preview
 ```
 
 The deployable static output is `out/`. The check confirms that required routes and assets exist, internal links respect the configured base path, machine-specific paths are absent, and draft stories are not exposed.
@@ -112,7 +99,7 @@ This produces links such as `/Stories/library/` and `/Stories/images/stories/...
 3. Edit the short frontmatter block.
 4. Write the story in normal Markdown.
 5. Change `status` from `draft` to `published` when it is ready.
-6. Run the build or push to `main`.
+6. Run `npm run build`, `npm test` and `npm run check` before publishing.
 
 The build discovers the file, validates its metadata, calculates reading time, creates the table of contents from `##` headings, adds the story to the Library, and generates its static URL. No route, import, story array, or page-count file needs editing.
 
