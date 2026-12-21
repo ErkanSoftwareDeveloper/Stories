@@ -38,3 +38,44 @@ test('production excludes drafts and repeated rendering does not mutate source t
     assert.equal(JSON.stringify(story.tokens), before);
   }
 });
+
+test('chapter links avoid earlier generated suffixes and reader controls', async (t) => {
+  const fs = await import('node:fs/promises');
+  const { tmpdir } = await import('node:os');
+  const { join } = await import('node:path');
+  const rootDir = await fs.mkdtemp(join(tmpdir(), 'story-anchors-'));
+  t.after(() => fs.rm(rootDir, { recursive: true, force: true }));
+  const directory = join(rootDir, 'content', 'stories');
+  await fs.mkdir(directory, { recursive: true });
+  await fs.writeFile(join(directory, 'sample.md'), `---
+title: Sample
+slug: sample
+description: Chapter navigation
+publishedAt: "2026-01-01"
+status: published
+---
+
+## Part
+
+## Part
+
+## Part 2
+
+## Part
+
+## Chapters
+
+## Main
+
+## Story title
+
+## Contents title
+
+## Chapter 7
+`);
+  const { publishedStories: [story] } = await loadStories({ rootDir });
+  assert.deepEqual(story.chapters.map(({ id }) => id), [
+    'part', 'part-2', 'part-2-2', 'part-3', 'chapters-2', 'main-2',
+    'story-title-2', 'contents-title-2', 'chapter-7'
+  ]);
+});
