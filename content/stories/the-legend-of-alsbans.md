@@ -3,7 +3,7 @@ title: "The Legend of Alsbans"
 slug: "legend-of-alsbans"
 description: "In the green forests of Humpellia and the towering dark of Trixalisse, Alsbans grows from loss into legend. His story moves through ancient wizards, broken families, war against Meras, and the hard search for a place to belong."
 publishedAt: "2025-12-18"
-updatedAt: "2026-12-07"
+updatedAt: "2026-12-30"
 status: "published"
 coverImage: "/images/stories/alsbans-cover.png"
 coverAlt: "A cloaked figure lifting a newborn beneath a sky filled with stars."
@@ -12764,3 +12764,382 @@ Alsbans looked out at the red sands.
 
 **“We start by finding Nipem.”**
 
+“Pack as much food as we can carry, Pelenia. We may have a long journey ahead of us. Let’s make sure we leave nothing behind that we might need.”
+
+Pelenia listened carefully. She gathered up all the food her small arms could carry while Alsbans collected the rest of their supplies. When everything was ready, they stepped out of the house to begin their journey east, the way Nipem had flown.
+
+Pelenia had taken only a few steps when she stopped.
+
+She turned to look back at her home.
+
+How often her sister’s voice had echoed through that little house. How safe she had felt there, how far away all the evil in the world had seemed.
+
+“I’ll come back,” she whispered.
+
+Just as she was about to turn away, the red sand stirred beneath her feet. A faint breeze slipped through her hair, and a voice whispered in her ear.
+
+*Take one last look.*
+
+Pelenia spun around to face Alsbans.
+
+“Did you say something?”
+
+He shook his head.
+
+“No. Come on, it’s time we went.”
+
+Pelenia stood looking at the house a little longer. She couldn’t tell where the voice had come from. Perhaps the wind had played a trick on her. Or perhaps it was her own heart speaking, so reluctant to leave.
+
+At last, she turned and followed Alsbans.
+
+***
+
+For a while they walked in silence. The sun rose slowly over the red sands, and behind them the wind swept their footprints away.
+
+“Alsbans?”
+
+“Yes?”
+
+“Couldn’t we go on without him? Couldn’t we just go and save my sister?”
+
+Alsbans answered without breaking stride.
+
+“I need Nipem to help me save your sister, Pelenia. Without him, I feel as though I’ve lost my sight.”
+
+“Do you think we’ll find him?”
+
+Alsbans stopped and turned to look at the little girl. He could see the worry in her eyes.
+
+“We’ll find him, Pelenia.”
+
+For a little while, at least, the certainty in his voice put her at ease.
+
+He took a few more steps before a question came to him. How had he gone all this time without thinking to ask it?
+
+“What’s her name?”
+
+“Whose?”
+
+“Your sister’s.”
+
+Pelenia called out from behind him.
+
+“My sister’s name is Acire.”
+
+For a moment, his steps slowed.
+
+*Acire.*
+
+He repeated the name to himself several times. It felt like a word he ought to have known long ago, one he had only now heard spoken aloud.
+
+“So her name is Acire,” he murmured.
+
+“Why? What is it, Alsbans?”
+
+The faintest smile touched his lips.
+
+“Nothing.”
+
+And they walked on.
+
+***
+
+When night fell, they found a place to rest. The sand that had burned beneath their feet all day grew cool as the hours passed.
+
+Alsbans spread his cloak over Pelenia. Worn out by the long walk, she was soon asleep.
+
+For a while, Alsbans lay gazing up at the stars, turning over the one name he could not put out of his mind.
+
+*Acire.*
+
+At last, he closed his eyes.
+
+And there she was again.
+
+The woman who had come to him in his dreams for years, whose face he had never quite managed to see. How many nights had he lain awake wondering who she was?
+
+Those green eyes…
+
+***
+
+“THE GIRL WITH THE GREEN EYES!”
+
+Alsbans woke with a cry and sat bolt upright.
+
+He struggled to catch his breath. As he wiped the sweat from his brow, he saw Pelenia sitting up beside him, wide-eyed with fright.
+
+“What’s wrong, Alsbans?”
+
+It took him a moment to remember where he was. Then he drew a deep breath.
+
+“Nothing. We should get going.”
+
+Pelenia rubbed her eyes.
+
+“Who’s the girl with the green eyes?”
+
+Alsbans hesitated.
+
+“I saw someone in a dream.”
+
+“But…”
+
+The look on Pelenia’s face changed.
+
+“My sister has green eyes too.”
+
+Alsbans slowly lifted his head.
+
+He could see the fear growing in her eyes.
+
+“Do you think something’s happened to her? What if she’s in danger, Alsbans? Maybe that’s why you saw her in your dream.”
+
+For a moment he studied the little girl’s face. In her fear, she might just have given him the most important clue yet to a mystery he had spent years trying to solve.
+
+“Do you believe in things like that, Pelenia? That our dreams can tell us something?”
+
+“Yes!”
+
+She tried to get to her feet at once.
+
+“Then let’s go. Please, Alsbans!”
+
+“We’ll have something to eat first. Then we can go.”
+
+They took out their provisions. Alsbans broke a small piece of bread in two and gave Pelenia the larger half.
+
+For a while they ate in silence.
+
+Then, looking down at the bread in her hands, Pelenia asked him a question.
+
+“Alsbans, have you ever lost anyone?”
+
+His hand stopped halfway to his mouth.
+
+Such a simple question. The kind a child might ask out of curiosity, expecting an answer of no more than a few words.
+
+To answer her, Alsbans had to remember his whole life.
+
+A sad smile crossed his face.
+
+“I lost my mother and father.”
+
+He fell silent for a moment.
+
+“And worse still, there was a time when I lost myself.”
+
+Pelenia tilted her head a little.
+
+“Were you little when you lost them?”
+
+“I was so little, Pelenia, I can’t even remember their faces. I only just learned their names.”
+
+Pelenia stared at him in astonishment. She tried to imagine what it would be like to have no memory of her mother’s face, or her father’s.
+
+Alsbans slowly lowered the bread to his lap.
+
+“Then I lost the woman who raised me. And after that, I had a brother. We didn’t have the same mother, but sometimes you can love someone who shares none of your blood so dearly that he becomes a part of you.”
+
+He gazed into the distance.
+
+“I lost him too.”
+
+The wind gently swept the sand before them.
+
+“There was a man who believed in me. His name was Kesal. He believed in me even when I had no faith in myself. He saw something in me that I couldn’t see. I used to think that one day I’d understand why he trusted me so much.”
+
+Alsbans smiled a little.
+
+“I had a whole people to look after once, you know.”
+
+Pelenia’s eyes grew wide.
+
+“Really?”
+
+“Yes. I promised I’d keep them safe.”
+
+“Where are they now?”
+
+Alsbans bowed his head.
+
+For a long time, he said nothing.
+
+“I couldn’t keep most of them safe, Pelenia.”
+
+The little girl stopped eating.
+
+Neither of them spoke for a while.
+
+One by one, the faces came back to Alsbans. Those who had trusted him, those who had hated him, those who had followed him, and those who had given their lives for him.
+
+“There was Mos… He died for me.”
+
+His voice grew quieter.
+
+“And then there was Inos.”
+
+At the sound of that name, the sorrow on his face gave way to a longing too deep for words.
+
+“He used to call me brother.”
+
+Alsbans closed his eyes. Once more he saw Petracisa crumble, saw the great pillars shatter, and through the thunder of falling stone he heard the last words Inos had called out to him.
+
+*Nothing will happen to me, brother!*
+
+*I promise!*
+
+“The last time I saw him, he promised me nothing would happen to him.”
+
+Pelenia asked softly, “Did he keep his promise?”
+
+Tears welled in Alsbans’s eyes.
+
+Perhaps, even if he could have known the answer to every question in the world, he would have chosen to live without knowing the truth about this one.
+
+He lifted his head and spoke without a moment’s hesitation.
+
+“Yes.”
+
+Then, through the tears gathering in his eyes, he smiled.
+
+“He keeps his promises.”
+
+Pelenia slowly got to her feet, came over to Alsbans and laid her small hand on his.
+
+“You made me a promise too.”
+
+Alsbans looked at her.
+
+“I know.”
+
+“Will you keep yours?”
+
+He took her little hand between both of his and held it tight.
+
+He had lost so many people. So many times, the weight of his own promises had brought him to his knees. And here stood a little girl who had placed all her hope in the answer he was about to give her.
+
+Alsbans smiled.
+
+**“That’s why I’m still alive, Pelenia.”**
+
+They stayed like that for a while.
+
+For the moment, neither of them needed to say anything more.
+
+At last, Alsbans stood up.
+
+“Come on. Let’s go.”
+
+Pelenia looked at the piece of bread he had left in his lap.
+
+“But you’ve hardly eaten.”
+
+Alsbans picked up the bread and tucked it away with the rest of their provisions.
+
+“I’ve had enough.”
+
+***
+
+They set out again.
+
+Alsbans asked every animal they came across about Nipem. He called to the birds passing overhead and bent down to speak to even the smallest creatures stirring in the sand, hoping for some word of him.
+
+None of them knew where Nipem was.
+
+As the days went by, their supplies dwindled.
+
+Some nights they slept beside camels they met along the way. On others, alone in the vast expanse of sand, they huddled together and waited for morning.
+
+By day, the sun drained the strength from their bodies. By night, the red sands shifted ceaselessly, changing the land they had crossed beyond recognition.
+
+Every morning they woke to what might have been another country.
+
+Dunes that had loomed ahead of them yesterday now lay behind them. The landmarks they had relied on to keep their bearings through the night were gone by morning.
+
+One day, Pelenia stopped.
+
+“Alsbans, are we lost?”
+
+Alsbans looked about him.
+
+To his right, then to his left.
+
+The same red sand stretched as far as he could see in every direction. There was no trail to follow, no landmark to tell him which way to turn.
+
+They were nearly out of food.
+
+“No, Pelenia. We’re not lost.”
+
+He no longer believed his own words.
+
+They walked on.
+
+The sun rose, sank and rose again.
+
+With every dune they climbed, they dared to hope that this time the view from the top would be different. Each time, the same emptiness stretched away before them to the foot of yet another dune.
+
+Pelenia’s steps grew heavier. Her little feet could barely carry her, and her lips were parched with thirst.
+
+“We’re lost, Alsbans. Just admit it.”
+
+“No.”
+
+“But we’re not getting anywhere!”
+
+Alsbans walked on without answering.
+
+Pelenia caught him by the hand and tugged at it, trying to get him to turn around.
+
+“We have to save my sister!”
+
+Alsbans wheeled around. All the helplessness, exhaustion and fear of the past few days came pouring out in his voice.
+
+“WE’RE GOING TO SAVE ACIRE, PELENIA!”
+
+Pelenia froze.
+
+The instant Alsbans saw her face, he wished he could take back the way he had said it.
+
+*Did I shout too loud?*
+
+*Have I frightened her?*
+
+He might well be the last person in the world she could trust. How could he have taken his anger out on a child?
+
+“Pelenia, I…”
+
+But Pelenia wasn’t listening.
+
+Her eyes were fixed on something just beyond his shoulder.
+
+Slowly, she raised her hand.
+
+“Alsbans…”
+
+“What is it?”
+
+The little girl’s lips trembled.
+
+“Look.”
+
+Alsbans turned.
+
+“There’s water over there!”
+
+At first, he could scarcely believe his eyes. He blinked and raised a hand to shield them from the sun.
+
+There, in the midst of all the red that had filled his vision for days, was a color he had almost forgotten.
+
+Green.
+
+Trees of a deep, vivid green, plants growing thick around them, and clear water holding the sunlight on its surface.
+
+In the very heart of the Red Sands lay a world that seemed to know nothing of the desert.
+
+For the first time in days, Alsbans saw joy light up Pelenia’s face.
+
+He took her hand.
+
+For a little while, they forgot how tired they were and how far they had come.
+
+With all the strength they had left, they hurried toward that patch of green in the red sands.
